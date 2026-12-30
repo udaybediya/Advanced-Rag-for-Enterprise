@@ -1,0 +1,46 @@
+:root {
+  --ink: #17324d;
+  --muted: #566b7f;
+  --page: #e9eff4;
+  --surface: #ffffff;
+  --line: #c9d5df;
+  --action: #1d5fa8;
+  --highlight: #ffe27a;
+  --danger: #a8322a;
+
+  font: 16px/1.5 'Avenir Next', Avenir, 'Segoe UI', 'Noto Sans', sans-serif;
+  color: var(--ink);
+  background: var(--page);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p,
+ul,
+dl,
+dd,
+pre {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--action);
+  outline-offset: 2px;
+}
